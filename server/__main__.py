@@ -1,4 +1,3 @@
-import os
 import sys
 sys.path.append('.')
 
@@ -30,7 +29,7 @@ if __name__ == "__main__":
         except Exception as err:
             print(f'[!] Error Occurred: {err}')
 
-    flaskapp.run('0.0.0.0', debug=bool(os.environ.get('DEBUG', False)))
+    flaskapp.run(host='127.0.0.1', debug=False)
     
     cursor.close()
     database.close()
